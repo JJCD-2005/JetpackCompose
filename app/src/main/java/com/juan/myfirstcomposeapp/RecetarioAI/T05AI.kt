@@ -1,4 +1,4 @@
-package com.juan.myfirstcomposeapp
+package com.juan.myfirstcomposeapp.RecetarioAI
 
 import android.Manifest
 import android.content.pm.PackageManager
@@ -12,7 +12,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.PhotoCamera
 import androidx.compose.material.icons.filled.RestaurantMenu
 import androidx.compose.material3.*
@@ -59,7 +58,7 @@ object GroqApiClient {
 class T05AIViewModel : ViewModel() {
     var recipeText by mutableStateOf("Captura una foto o escribe tus ingredientes.")
     var isLoading by mutableStateOf(false)
-    val apiKey = "TU_API_KEY_AQUI" // No pegues la llave real aquí
+    val apiKey = "TU_API_KEY_AQUI"
 
     fun analyzeIngredientsImage(bitmap: Bitmap) {
         viewModelScope.launch {

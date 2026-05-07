@@ -1,4 +1,4 @@
-package com.juan.myfirstcomposeapp
+package com.juan.myfirstcomposeapp.News
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable

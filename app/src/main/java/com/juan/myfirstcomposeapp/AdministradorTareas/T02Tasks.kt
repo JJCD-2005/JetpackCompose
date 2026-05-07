@@ -1,4 +1,4 @@
-package com.juan.myfirstcomposeapp
+package com.juan.myfirstcomposeapp.AdministradorTareas
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn

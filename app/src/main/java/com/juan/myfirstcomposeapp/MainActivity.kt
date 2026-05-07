@@ -1,5 +1,7 @@
 package com.juan.myfirstcomposeapp
 
+import com.juan.myfirstcomposeapp.News.NewsDetailScreen
+import com.juan.myfirstcomposeapp.News.T01Intro
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -21,6 +23,10 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.juan.myfirstcomposeapp.AdministradorTareas.T02TasksScreen
+import com.juan.myfirstcomposeapp.AppFinanciera.T04FinanceScreen
+import com.juan.myfirstcomposeapp.Clima.T03WeatherScreen
+import com.juan.myfirstcomposeapp.RecetarioAI.T05AIScreen
 import com.juan.myfirstcomposeapp.ui.theme.MyFirstComposeAppTheme
 
 sealed class Screen(val route: String, val title: String, val icon: ImageVector) {
